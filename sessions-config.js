@@ -3,5 +3,6 @@
 window.KD = {
   url: 'https://wntqcuyylhoccgycakqi.supabase.co',
   key: 'sb_publishable_7mra9kJ8WSSPvQVXsWCmtA_tJRAYNE0',
-  tz: 'Europe/London'
+  tz: 'Europe/London',
+  venue: 'spaces-west-george'   // shown when the link names no venue
 };
