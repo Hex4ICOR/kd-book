@@ -12,9 +12,12 @@ These are copies. The pages are made and tested in [kd-hud](https://github.com/H
 
 ```
 cp kd-hud/v.html kd-book/index.html
-cp -R kd-hud/{taster.html,icon-180.png,look.css,book.css,venues.js,fonts} kd-book/
+cp -R kd-hud/{taster.html,icon-180.png,look.css,book.css,venues.js,stamp.py,fonts} kd-book/
 cp kd-hud/motion/{screens.css,stage.js,booking.js} kd-book/motion/
+python3 kd-book/stamp.py
 ```
+
+The last line stamps the pages, so that a visitor always gets the files they were tested with.
 
 Only `sessions-config.js` and `CNAME` belong to this repository.
 
